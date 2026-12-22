@@ -37,7 +37,7 @@ public class Vehicle {
         this.price = price;
     }
 
-  
+
     public Integer getVin() { return vin; }
     public void setVin(Integer vin) { this.vin = vin; }
 
